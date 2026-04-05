@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="24dp"
+    android:background="@drawable/bg_gradient"
+    android:id="@+id/headerContainer"
+    android:animateLayoutChanges="true">
+
+    <!-- Animated Avatar with Glow -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/avatarCard"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        app:cardCornerRadius="40dp"
+        app:cardElevation="8dp"
+        app:cardBackgroundColor="@color/primary_dark"
+        android:animateLayoutChanges="true">
+
+        <ImageView
+            android:id="@+id/ivAvatar"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/ic_avatar"
+            android:padding="16dp"
+            android:tint="@color/white"
+            android:scaleType="centerInside" />
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Username with animation -->
+    <TextView
+        android:id="@+id/tvUsername"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Guest User"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:alpha="0"
+        android:translationY="20dp" />
+
+    <!-- Email -->
+    <TextView
+        android:id="@+id/tvEmail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="user@cyberguard.com"
+        android:textColor="@color/primary_light"
+        android:textSize="12sp"
+        android:alpha="0"
+        android:translationY="20dp" />
+
+    <!-- Security Badge with animation -->
+    <com.google.android.material.chip.Chip
+        android:id="@+id/chipSecurity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Security Level: HIGH"
+        android:textColor="@color/black"
+        app:chipBackgroundColor="@color/accent"
+        app:chipIcon="@drawable/ic_shield"
+        app:chipIconTint="@color/black"
+        android:textSize="10sp"
+        android:alpha="0"
+        android:scaleX="0.8"
+        android:scaleY="0.8" />
+
+</LinearLayout>

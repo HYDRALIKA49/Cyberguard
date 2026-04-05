@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Dashboard Section -->
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_dashboard"
+            android:icon="@drawable/ic_dashboard"
+            android:title="Dashboard" />
+    </group>
+
+    <!-- Security Tools Section -->
+    <group android:checkableBehavior="single">
+        <item android:title="SECURITY TOOLS">
+            <menu>
+                <item
+                    android:id="@+id/nav_risk"
+                    android:icon="@drawable/ic_risk"
+                    android:title="Risk Analyzer" />
+
+                <item
+                    android:id="@+id/nav_auth"
+                    android:icon="@drawable/ic_auth"
+                    android:title="Authentication" />
+
+                <item
+                    android:id="@+id/nav_crypto"
+                    android:icon="@drawable/ic_crypto"
+                    android:title="Cryptography" />
+
+                <item
+                    android:id="@+id/nav_attack"
+                    android:icon="@drawable/ic_attack"
+                    android:title="Attack Laboratory" />
+            </menu>
+        </item>
+    </group>
+
+    <!-- Forensics & Law Section -->
+    <group android:checkableBehavior="single">
+        <item android:title="FORENSICS &amp; LAW">
+            <menu>
+                <item
+                    android:id="@+id/nav_forensic"
+                    android:icon="@drawable/ic_forensic"
+                    android:title="Forensics Lab" />
+
+                <item
+                    android:id="@+id/nav_law"
+                    android:icon="@drawable/ic_law"
+                    android:title="Cyber Law" />
+            </menu>
+        </item>
+    </group>
+
+    <!-- Account Section -->
+    <group android:checkableBehavior="single">
+        <item android:title="ACCOUNT">
+            <menu>
+                <item
+                    android:id="@+id/nav_logout"
+                    android:icon="@drawable/ic_logout"
+                    android:title="Logout" />
+            </menu>
+        </item>
+    </group>
+
+</menu>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CyberGuard</string>
+    <string name="welcome">Welcome to CyberGuard</string>
+    <string name="security_score">Security Score</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="risk_analyzer">Risk Analyzer</string>
+    <string name="password_checker">Password Checker</string>
+    <string name="encryption_tool">Encryption Tool</string>
+    <string name="attack_simulator">Attack Simulator</string>
+    <string name="forensics">Forensics</string>
+    <string name="cyber_law">Cyber Law</string>
+    <string name="pro_tip">Pro Tip</string>
+    <string name="pro_tip_text">Always enable 2-factor authentication for your important accounts.</string>
+</resources>

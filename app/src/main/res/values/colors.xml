@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors - Cyber Blue -->
+    <color name="primary">#00E5FF</color>
+    <color name="primary_dark">#00B8D4</color>
+    <color name="primary_light">#80FFFF</color>
+
+    <!-- Secondary Colors - Neon Purple -->
+    <color name="secondary">#B388FF</color>
+    <color name="secondary_dark">#7C4DFF</color>
+    <color name="secondary_light">#E8DEFF</color>
+
+    <!-- Accent Colors -->
+    <color name="accent">#00E676</color>
+    <color name="accent_dark">#00C853</color>
+    <color name="accent_light">#B9F6CA</color>
+
+    <!-- Status Colors -->
+    <color name="danger">#FF5252</color>
+    <color name="danger_dark">#FF1744</color>
+    <color name="warning">#FFD740</color>
+    <color name="warning_dark">#FFC400</color>
+    <color name="success">#69F0AE</color>
+    <color name="info">#40C4FF</color>
+
+    <!-- Neutral Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_medium">#9E9E9E</color>
+    <color name="gray_dark">#424242</color>
+
+    <!-- Background Colors - Dark Cyber Theme -->
+    <color name="background">#0A0E17</color>
+    <color name="background_dark">#06090F</color>
+    <color name="background_light">#141A24</color>
+
+    <!-- Card Colors -->
+    <color name="card_dark">#1A1F2E</color>
+    <color name="card_medium">#222838</color>
+    <color name="card_light">#2D3445</color>
+
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#0A0E17</color>
+    <color name="gradient_end">#1A1F2E</color>
+    <color name="gradient_accent_start">#00E5FF</color>
+    <color name="gradient_accent_end">#B388FF</color>
+
+    <!-- Glassmorphism Effects -->
+    <color name="glass_background">#1AFFFFFF</color>
+    <color name="glass_border">#33FFFFFF</color>
+
+    <!-- Neon Glow Colors -->
+    <color name="neon_blue">#00E5FF</color>
+    <color name="neon_purple">#B388FF</color>
+    <color name="neon_green">#00E676</color>
+    <color name="neon_red">#FF5252</color>
+    <color name="neon_yellow">#FFD740</color>
+
+    <!-- Terminal Colors -->
+    <color name="terminal_black">#0C0C0C</color>
+    <color name="terminal_green">#0F0</color>
+    <color name="terminal_red">#F00</color>
+    <color name="terminal_blue">#0AF</color>
+    <color name="terminal_white">#FFF</color>
+</resources>
